@@ -5,10 +5,10 @@ permalink: /futurelab/
 description: "Tien-Chen Lin's plans for an independent group studying neuronal compartment identity, with project ownership, quantitative training, and reproducible research."
 ---
 
-<header class="page-intro" markdown="0"><p class="eyebrow">Building an independent group</p><h1>Mechanistic depth.<br>Room to grow.</h1><p class="section-lead">I am preparing to establish an independent group studying how developing neurons preserve axonal and dendritic identities while retaining the capacity to remodel.</p><p class="status-note">Currently a postdoctoral researcher at DZNE Bonn. Recruitment will begin once a host position is established.</p></header>
+<header class="page-intro" markdown="0"><p class="eyebrow">Building an independent group</p><h1>Mechanistic depth. Room to grow.</h1><p class="section-lead">I am preparing to establish an independent group studying how developing neurons preserve axonal and dendritic identities while retaining the capacity to remodel.</p><p class="status-note">Currently a postdoctoral researcher at DZNE Bonn. Recruitment will begin once a host position is established.</p></header>
 
 <section class="editorial-section">
-<div class="section-heading" markdown="0"><p class="eyebrow">The scientific focus</p><h2>A question<br>we can make our own.</h2></div>
+<div class="section-heading" markdown="0"><p class="eyebrow">The scientific focus</p><h2>A question we can make our own.</h2></div>
 <div class="section-body" markdown="1">
 The group will begin with two connected questions: when a selected axon becomes difficult to reassign, and when a competing neurite can retain an additional axonal identity. A matched culture–tissue comparison will test how developing tissue changes these outcomes.
 
@@ -19,7 +19,7 @@ The core approach follows the same neurite before, during, and after a reversibl
 </section>
 
 <section class="editorial-section" id="mentoring">
-<div class="section-heading" markdown="0"><p class="eyebrow">Working with me</p><h2>Ownership,<br>feedback, and rigor.</h2></div>
+<div class="section-heading" markdown="0"><p class="eyebrow">Working with me</p><h2>Ownership, feedback, and rigor.</h2></div>
 <div class="section-body" markdown="1">
 **Project ownership.** My aim is for each researcher to learn to frame a question, design a discriminating experiment, and defend an interpretation. Responsibility and support should develop together.
 
@@ -34,7 +34,7 @@ The core approach follows the same neurite before, during, and after a reversibl
 </section>
 
 <section class="editorial-section">
-<div class="section-heading" markdown="0"><p class="eyebrow">Experience behind the approach</p><h2>From a question<br>to a finished project.</h2></div>
+<div class="section-heading" markdown="0"><p class="eyebrow">Experience behind the approach</p><h2>From a question to a finished project.</h2></div>
 <div class="section-body" markdown="1">
 I have supervised three M.Sc. research projects or rotations in Bonn and Heidelberg. In Josephine Hahn’s 2025 rotation, I designed and supervised a project on ARP2/3/myosin-II control of microtubule retrograde flow, integrating live imaging, pharmacological perturbation, Fiji kymographs, and R analysis.
 
@@ -45,7 +45,7 @@ I coordinated the University of Bonn’s M.Sc. Molecular Cell Biology EM5 practi
 </section>
 
 <section class="editorial-section">
-<div class="section-heading" markdown="0"><p class="eyebrow">Start a conversation</p><h2>Ideas, people,<br>and collaborations.</h2></div>
+<div class="section-heading" markdown="0"><p class="eyebrow">Start a conversation</p><h2>Ideas, people, and collaborations.</h2></div>
 <div class="section-body" markdown="1">
 I welcome conversations with prospective students, postdocs, and collaborators interested in neuronal development, cytoskeletal cell biology, quantitative imaging, or molecular mechanism.
 

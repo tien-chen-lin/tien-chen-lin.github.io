@@ -1,0 +1,100 @@
+// December 2026: open academic layouts and a single typographic voice.
+:root { --bg-primary: #fdfdfb; --bg-secondary: #f3f5f2; --bg-card: #fff; }
+body, h1, h2, h3, h4, h5, h6, .navbar-brand, .profile-name, .news-date,
+.eyebrow, .evidence-meta, .figure-label, .question-number, .file-label, .page-note,
+.research-sequence b, .diagram-annotation, .diagram-small {
+  font-family: 'Hanken Grotesk', Helvetica, Arial, sans-serif;
+  font-variation-settings: normal;
+}
+h1, h2, h3, h4, h5, h6 { font-weight: 600; letter-spacing: -.025em; }
+h2::after { display: none; }
+.navbar-brand { font-size: 1.15rem; font-weight: 600; }
+.navbar-brand img { display: none; }
+.navbar { padding-top: 1rem; padding-bottom: 1rem; }
+.nav-link { font-size: .88rem; }
+.identity-hero { padding: 4.5rem 0; gap: 4rem; }
+.identity-hero h1 { font-weight: 600; font-size: clamp(2.4rem, 4.5vw, 3.5rem); line-height: 1.12; letter-spacing: -.035em; }
+.identity-hero h1 em { font-style: normal; font-weight: inherit; color: inherit; }
+.identity-hero__figure { background: transparent; padding: 0; border: 0; }
+.identity-hero__figure figcaption { padding: .8rem 0 0; font-size: .84rem; color: var(--text-muted); }
+.hero-intro { max-width: 46ch; }
+.hero-byline { font-size: .9rem; }
+.action-primary { padding: 0; border: 0; border-radius: 0; background: transparent; color: var(--accent); }
+.action-primary:hover { background: transparent; color: var(--accent); }
+.action-links, .text-link { font-size: .9rem; }
+.file-label { font-size: .75rem; letter-spacing: 0; }
+.eyebrow, .evidence-meta, .figure-label, .page-note { text-transform: none; letter-spacing: 0; font-weight: 400; }
+.eyebrow { font-size: .9rem; color: var(--text-muted); }
+.diagram-grid { display: none; }
+.diagram-annotation { font-size: 13px; letter-spacing: 0; }
+.diagram-small { font-size: 14px; }
+.home-questions { padding: 4rem 0; }
+.home-questions__intro { margin-bottom: 2.5rem; }
+.home-questions__intro h2, .investigator-copy h2, .section-heading h2 { font-size: 2rem; line-height: 1.2; }
+.home-question-grid { gap: 4rem; }
+.home-question { padding: 0; border: 0; background: transparent; }
+.home-question h3 { font-size: 1.35rem; }
+.home-tissue { margin-top: 2.5rem; padding-top: 2rem; }
+.home-tissue h3 { color: var(--text-primary); }
+.selected-work { padding: 2.5rem 0 3rem; }
+.selected-work > h2 { font-size: 1.5rem; margin-bottom: 1.7rem; }
+.evidence-grid { gap: 2.5rem; }
+.evidence-grid article + article { border: 0; padding-left: 0; }
+.evidence-grid h3 { font-size: 1.15rem; }
+.evidence-meta { font-size: .8rem; }
+.evidence-grid article > p:last-child { font-size: .94rem; }
+.investigator-section { gap: 4.5rem; padding: 4.5rem 0; }
+.investigator-photo .eyebrow { font-size: .8rem; white-space: normal; }
+.professional-links li, .professional-links a { font-size: .85rem; }
+.page-intro { padding-top: 4rem; padding-bottom: 3.5rem; }
+.page-intro h1 { font-size: clamp(2.2rem, 4.2vw, 3.2rem); font-weight: 600; line-height: 1.16; max-width: 26ch; }
+.section-nav { border-top: 0; padding-top: 0; padding-bottom: 1.7rem; font-size: .88rem; }
+.research-section { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 4.5rem; align-items: center; padding: 4.5rem 0; border-bottom: 1px solid var(--border-color); scroll-margin-top: 4rem; }
+.research-section--reverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+.research-section--reverse > .research-copy { grid-column: 2; grid-row: 1; }
+.research-section--reverse > .research-figure { grid-column: 1; grid-row: 1; }
+.research-copy { min-width: 0; }
+.research-copy h2, .research-text h2 { font-size: clamp(1.6rem, 2.8vw, 2.1rem); line-height: 1.22; margin: 0 0 1.1rem; }
+.research-question { color: var(--text-primary); font-weight: 600; margin-bottom: 1.3rem; }
+.research-copy > :last-child, .research-text > :last-child { margin-bottom: 0; }
+.research-figure { margin: 0; min-width: 0; }
+.research-figure img, .neurite-challenge { display: block; width: 100%; height: auto; }
+.neurite-challenge text { font-family: 'Hanken Grotesk', Helvetica, Arial, sans-serif; font-size: 16px; }
+.research-figure figcaption { font-size: .84rem; line-height: 1.65; color: var(--text-muted); padding-top: 1rem; }
+.research-text { padding: 4rem 0; border-bottom: 1px solid var(--border-color); scroll-margin-top: 4rem; }
+.research-text p { max-width: 80ch; }
+.research-text .research-question { max-width: 65ch; }
+.research-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.research-notes h3 { font-size: 1.12rem; margin: 0 0 .7rem; }
+.research-notes p { font-size: .96rem; }
+#questions { scroll-margin-top: 4rem; }
+.research-media { padding: 4rem 0; }
+.media-intro { grid-template-columns: 1fr 1.5fr; gap: 4rem; }
+.media-heading { min-height: 0; margin-bottom: 1rem; }
+.media-heading h3 { font-size: 1.2rem; margin: 0; }
+.media-figure video, .recorded-talk .yt-embed { border: 0; border-radius: 0; }
+.media-figure figcaption, .recorded-talk figcaption { font-size: .85rem; }
+.page-note { font-size: .8rem; }
+.site-footer { background: var(--bg-primary); }
+.site-footer h5 { text-transform: none; letter-spacing: 0; font-size: .9rem; color: var(--text-primary); }
+.site-footer p, .site-footer a { font-size: .85rem; }
+[data-bs-theme='dark'] { --bg-primary: #141c1a; --bg-secondary: #1b2622; --bg-card: #19221f; }
+@media (max-width: 900px) {
+  .identity-hero, .research-section, .investigator-section { gap: 2.5rem; }
+  .home-question-grid { gap: 2.5rem; }
+}
+@media (max-width: 767px) {
+  .identity-hero { padding: 2.5rem 0 3rem; }
+  .identity-hero h1 { font-size: clamp(2.2rem, 8.5vw, 3.2rem); }
+  .home-questions { padding: 2.7rem 0; }
+  .home-question-grid { gap: 2rem; }
+  .home-tissue { margin-top: 2rem; padding-top: 1.5rem; }
+  .evidence-grid article + article { border: 0; padding-top: 0; }
+  .investigator-section, .research-text { padding: 3rem 0; }
+  .page-intro { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+  .research-section, .research-section--reverse { grid-template-columns: 1fr; gap: 2rem; padding: 3rem 0; }
+  .research-section--reverse > .research-copy, .research-section--reverse > .research-figure { grid-column: auto; grid-row: auto; }
+  .research-section > .research-figure { width: 100%; max-width: 480px; justify-self: center; }
+  .research-notes, .media-intro { grid-template-columns: 1fr; gap: 1.5rem; }
+  .media-grid { gap: 2.5rem; }
+}

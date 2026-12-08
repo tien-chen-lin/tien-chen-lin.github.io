@@ -1,0 +1,32 @@
+<svg class="neurite-challenge" viewBox="0 0 480 360" role="img" aria-labelledby="{{ include.kind }}-diagram-title {{ include.kind }}-diagram-desc" xmlns="http://www.w3.org/2000/svg">
+  {% if include.kind == 'persistence' %}
+  <title id="{{ include.kind }}-diagram-title">Following the selected axon through a reversible perturbation</title>
+  <desc id="{{ include.kind }}-diagram-desc">A developing neuron with its selected axon highlighted in teal. A dashed circle marks a reversible challenge to the axon. Identity is followed after withdrawal and recovery.</desc>
+  {% else %}
+  <title id="{{ include.kind }}-diagram-title">Challenging a competing neurite</title>
+  <desc id="{{ include.kind }}-diagram-desc">A developing neuron with an existing axon in teal and a competing neurite highlighted in ochre. Local promotion of the competitor is followed by withdrawal and observation of both neurites.</desc>
+  {% endif %}
+  <g fill="none" stroke="var(--diagram-neutral)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M205 176C170 157 158 130 124 132L84 111M126 132L110 103"/>
+    <path d="M206 190C183 210 157 216 145 250M173 222L132 227"/>
+    <path d="M229 191C240 220 257 235 260 263M250 239L285 247"/>
+    <path d="M218 161C211 136 220 115 207 98L185 78M207 100L226 76"/>
+  </g>
+  <path d="M239 168C268 150 268 117 297 106S346 120 373 93L414 59M372 94L401 107M402 70L411 44" fill="none" stroke="var(--accent)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M239 180C268 185 281 171 301 176L327 185" fill="none" stroke="{% if include.kind == 'persistence' %}var(--diagram-neutral){% else %}var(--ochre){% endif %}" stroke-width="5" stroke-linecap="round"/>
+  <path d="M201 166C206 149 228 148 241 162C254 178 243 196 226 200C207 201 195 184 201 166Z" fill="var(--bg-primary)" stroke="var(--diagram-neutral)" stroke-width="2"/>
+  <ellipse cx="221" cy="176" rx="9" ry="11" fill="none" stroke="var(--diagram-neutral)" stroke-width="1.5"/>
+  {% if include.kind == 'persistence' %}
+  <circle cx="313" cy="107" r="29" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path d="M291 86L264 50H116" fill="none" stroke="var(--accent)" stroke-width="1"/>
+  <text x="45" y="39" fill="var(--accent)">Selected axon</text>
+  <text x="260" y="225" fill="var(--text-secondary)">Perturb, then withdraw</text>
+  <text x="65" y="322" fill="var(--text-secondary)">Does the original identity persist?</text>
+  {% else %}
+  <circle cx="302" cy="177" r="28" fill="none" stroke="var(--ochre)" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path d="M323 194L347 225H437" fill="none" stroke="var(--ochre)" stroke-width="1"/>
+  <text x="285" y="249" fill="var(--ochre)">Competing neurite</text>
+  <text x="298" y="44" fill="var(--accent)">Existing axon</text>
+  <text x="50" y="322" fill="var(--text-secondary)">Can an additional identity persist?</text>
+  {% endif %}
+</svg>

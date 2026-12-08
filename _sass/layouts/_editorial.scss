@@ -54,6 +54,21 @@ h2.eyebrow::after { display: none; }
 .diagram-rule { opacity: .25; }
 .selected-work { padding: 1.8rem 0 2.8rem; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
 .selected-work > .eyebrow { margin-bottom: 1.4rem; }
+.home-questions { padding: 2.8rem 0 3rem; border-top: 1px solid var(--border-color); }
+.home-questions__intro { margin-bottom: 1.8rem; }
+.home-questions__intro h2 { margin: 0 0 .8rem; font-size: clamp(1.7rem, 3vw, 2.2rem); }
+.home-questions__intro h2::after { display: none; }
+.home-questions__intro p:last-child { max-width: 62ch; margin-bottom: 0; }
+.home-question-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.home-question { display: flex; flex-direction: column; padding: 1.6rem; border-top: 2px solid var(--accent); background: var(--bg-secondary); }
+.home-question h3 { margin: 0 0 .9rem; font-size: 1.5rem; line-height: 1.25; }
+.home-question p { margin-bottom: 1.3rem; }
+.home-question .text-link { margin-top: auto; }
+.home-tissue { display: grid; grid-template-columns: 1fr 1.4fr auto; align-items: center; gap: 1.5rem; padding: 1.5rem 0 0; margin-top: 1.5rem; border-top: 1px solid var(--border-color); }
+.home-tissue h3 { font-family: 'Hanken Grotesk', sans-serif; font-size: 1rem; line-height: 1.5; margin: 0; color: var(--ochre); }
+.home-tissue p { font-size: .94rem; line-height: 1.7; margin: 0; }
+.home-questions .eyebrow { font-size: .82rem; letter-spacing: .05em; }
+.question-row[id] { scroll-margin-top: 6rem; }
 .evidence-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
 .evidence-grid article + article { border-left: 1px solid var(--border-color); padding-left: 2rem; }
 .evidence-meta { color: var(--text-muted); font-size: .59rem; letter-spacing: .035em; margin: 0 0 .7rem; }
@@ -150,6 +165,11 @@ body::before { display: none; }
   .identity-hero__figure { max-width: 520px; width: 100%; justify-self: center; }
   .identity-hero__figure figcaption { font-size: .8rem; }
   .evidence-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .home-question-grid, .home-tissue { grid-template-columns: 1fr; }
+  .home-questions { padding: 2rem 0 2.3rem; }
+  .home-question { padding: 1.3rem; }
+  .home-question h3 { font-size: 1.4rem; }
+  .home-tissue { gap: .7rem; }
   .evidence-grid article + article { border-left: none; padding-left: 0; padding-top: 1.4rem; border-top: 1px solid var(--border-color); }
   .evidence-meta { font-size: .65rem; }
   .editorial-section, .investigator-section { grid-template-columns: 1fr; gap: 1.6rem; padding: 2.8rem 0; }
